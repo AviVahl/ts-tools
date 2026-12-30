@@ -1,3 +1,6 @@
+NOTE: This repository has been deprecated.
+A new, modern, typescript 7+ integration for Node.js is available at https://github.com/AviVahl/ts-node-hooks
+
 # TypeScript Tools for Node.js
 
 Several packages to assist [TypeScript](https://www.typescriptlang.org/) developers working with [Node.js](https://nodejs.org/en/).
